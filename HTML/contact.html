@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Contact Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+  </style>
+  <script src="../JS/contact.js" defer></script>
+</head>
+
+
+
+<body class ="bg-white">
+    <nav class="navbar bg-success">
+        <ul class="d-flex flex-row nav-links list-unstyled p-3">
+            <li><a href="index.html" class="text-decoration-none text-white me-2 ms-2 fw-semibold" >Home</a></li>
+            <li><a href="destinations.html" class="text-decoration-none text-white me-2 ms-2 fw-semibold" >Destinations</a></li>
+            <li><a href="itinerary-forum.html" class="text-decoration-none text-white me-2 ms-2 fw-semibold" >Itinerary forum</a></li>
+        </ul>
+    </nav>
+
+    <div class="container p-3  h-auto">
+        <div class ="row justify-content-center align-items-center vw-180">
+            <div class="col-md-3 shadow-lg rounded-3 bg-warning p-3">
+                <h1>Contact Us</h1>
+
+                <form id="contactUs">
+                    <div class ="m-2">
+                        <label class="form-label fw-semibold">
+                                    Name: <span class="text-danger">*Required field!</span>
+                                </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="name">
+                    </div>
+                    <div class ="m-2">
+                        <label class="form-label fw-semibold">
+                                    Phone number: <span class="text-danger">*Required field!</span>
+                                </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="phoneNumber">
+                    </div>
+                    <div class ="m-2">
+                        <label class="form-label fw-semibold">
+                                    Email: <span class="text-danger">*Required field!</span>
+                                </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="email">
+                    </div>
+                    <div class ="m-2">
+                        <label class="form-label fw-semibold">
+                                    Message:(optional)
+                                </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="message">
+                    </div>
+                    <button
+                        class="btn btn-success w-50 h-auto fw-semibold justify-content-center align-items-center"
+                        type="submit">
+
+                        Submit Details 
+
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+        
+
+<footer class="footer d-flex bg-success bg-gradient justify-content-center p-2">
+   <div class=" container ms-0 me-2 ">
+    <div class="row d-flex justify-content-center">
+    
+    <div class="col-1 col-sm-3 ">
+    <ul class="nav-links list-unstyled">
+        <li><a href="index.html" class="text-decoration-none text-white me-2 ms-2 " >Home</a></li>
+        <li><a href="about.html" class="text-decoration-none text-white me-2 ms-2 " >About Us</a></li>
+        <li><a href="contact.html" class="text-decoration-none text-white me-2 ms-2 " >Contact Us</a></li>
+        <li><a href="destinations.html" class="text-decoration-none text-white me-2 ms-2 " >Destinations</a></li>
+    </ul>
+    </div>
+   
+    
+   <div class="col-1 col-sm-3">
+   <ul class="nav-links list-unstyled">
+        <li><a href="destination-details.html" class="text-decoration-none text-white me-2 ms-2 " >Destination Details</a></li>
+        <li><a href="itinerary.html" class="text-decoration-none text-white me-2 ms-2 " >Map/itinerary</a></li>
+        <li><a href="tour-packages.html" class="text-decoration-none text-white me-2 ms-2 " >Tour packages</a></li>
+        <li><a href="itinerary-forum.html" class="text-decoration-none text-white me-2 ms-2 " >Itinerary forum</a></li>
+    </ul>
+    </div>
+    
+    <div class="col-1 col-sm-3"> 
+    <ul class="nav-links list-unstyled">
+        <li><a href="FAQ.html" class="text-decoration-none text-white me-2 ms-2 " >FAQ</a></li>
+        <li><a href="gallery.html" class="text-decoration-none text-white me-2 ms-2 " >Gallery</a></li>
+        <li><a href="travel-tips.html" class="text-decoration-none text-white me-2 ms-2 " >Travel tips</a></li>
+        <li><a href="testimonials.html" class="text-decoration-none text-white me-2 ms-2 " >Testimonials</a></li>
+    </ul>
+    </div>  
+     </div>   
+   </div>
+</footer>
+</body>
+</html>

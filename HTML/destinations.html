@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Destinations</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+  </style>
+  <script src="../JS/destinations.js" defer></script>
+</head>
+
+<body class ="bg-white">
+    <nav class="navbar bg-success">
+        <ul class="d-flex flex-row nav-links list-unstyled p-3">
+            <li><a href="index.html" class="text-decoration-none text-white me-2 ms-2 fw-semibold" >Home</a></li>
+            <li><a href="destinations.html" class="text-decoration-none text-white me-2 ms-2 fw-semibold" >Destinations</a></li>
+            <li><a href="itinerary-forum.html" class="text-decoration-none text-white me-2 ms-2 fw-semibold" >Itinerary forum</a></li>
+        </ul>
+    </nav>
+
+    <div class="container mt-2">
+        <!--bootstrap input field-->
+<input class="form-control mb-3" id="filter" type="text" placeholder="Type to filter...">
+</div>
+
+
+<!--filter controls-->
+<div class="container mb-3">
+    <div class="row">
+        <div class="col-md-4">
+            <select class="form-select" id="regionFilter">
+                <option value="">All Regions</option>
+                <option value="Europe">Europe</option>
+                <option value="Asia">Asia</option>
+                <option value="Australia">Australia</option>
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <select class="form-select" id="budgetFilter">
+                <option value="">All Budgets</option>
+                <option value="Budget">Budget</option>
+                <option value="Mid-range">Mid-range</option>
+                <option value="Luxury">Luxury</option>
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <select class="form-select" id="typeFilter">
+                <option value="">All Types</option>
+                <option value="Culture">Culture</option>
+                <option value="City">City</option>
+                <option value="Beach">Beach</option>
+                <option value="Adventure">Adventure</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+    <div class="row">
+        <div class=" destination col-3 m-5 p-3 border border-3 rounded"
+     data-region="Europe"
+     data-budget="Luxury"
+     data-type="Culture">
+            <img src="../Images/Venice.jpeg" class="img-fluid rounded" alt="Venice">
+            <h3>Venice, Italy</h3>
+            <p>A city in northeastern Italy, famous for being built on more than 100 small islands connected by over 400 bridges.</p>
+           <a href="destination-details.html?id=venice" class="btn btn-primary">View Details</a>
+        </div>
+
+        <div class=" destination col-3 m-5 p-3 border border-3 rounded"
+     data-region="Asia"
+     data-budget="Mid-range"
+     data-type="City">
+            <img src="../Images/HongKong.jpeg" class="img-fluid rounded" alt="Hong Kong">
+            <h3>Hong Kong</h3>
+            <p>A city on the southern coast of China, known for its impressive skyline, bustling harbor, and unique blend of Eastern and Western cultures.</p>
+                <a href="destination-details.html?id=hongkong" class="btn btn-primary">View Details</a>
+        </div>
+        <div class="  destination col-3 m-5 p-3 border border-3 rounded"
+     data-region="Australia"
+     data-budget="Budget"
+     data-type="Adventure">
+            <img src="../Images/SydneyHarbourBridge.jpeg" class="img-fluid rounded" alt="Venice">
+            <h3>Sydney, Australia</h3>
+            <p>The largest and one of the most iconic cities in Australia, located on the country's southeastern coast.</p>
+            <a href="destination-details.html?id=sydney" class="btn btn-primary">View Details</a>
+        </div>
+    </div>
+</div>
+
+
+<footer class="footer d-flex bg-success bg-gradient justify-content-center p-2">
+   <div class=" container ms-0 me-2 ">
+    <div class="row d-flex justify-content-center">
+    
+    <div class="col-1 col-sm-3 ">
+    <ul class="nav-links list-unstyled">
+        <li><a href="index.html" class="text-decoration-none text-white me-2 ms-2 " >Home</a></li>
+        <li><a href="about.html" class="text-decoration-none text-white me-2 ms-2 " >About Us</a></li>
+        <li><a href="contact.html" class="text-decoration-none text-white me-2 ms-2 " >Contact Us</a></li>
+        <li><a href="destinations.html" class="text-decoration-none text-white me-2 ms-2 " >Destinations</a></li>
+    </ul>
+    </div>
+   
+    
+   <div class="col-1 col-sm-3">
+   <ul class="nav-links list-unstyled">
+        <li><a href="destination-details.html" class="text-decoration-none text-white me-2 ms-2 " >Destination Details</a></li>
+        <li><a href="itinerary.html" class="text-decoration-none text-white me-2 ms-2 " >Map/itinerary</a></li>
+        <li><a href="tour-packages.html" class="text-decoration-none text-white me-2 ms-2 " >Tour packages</a></li>
+        <li><a href="itinerary-forum.html" class="text-decoration-none text-white me-2 ms-2 " >Itinerary forum</a></li>
+    </ul>
+    </div>
+    
+    <div class="col-1 col-sm-3"> 
+    <ul class="nav-links list-unstyled">
+        <li><a href="FAQ.html" class="text-decoration-none text-white me-2 ms-2 " >FAQ</a></li>
+        <li><a href="gallery.html" class="text-decoration-none text-white me-2 ms-2 " >Gallery</a></li>
+        <li><a href="travel-tips.html" class="text-decoration-none text-white me-2 ms-2 " >Travel tips</a></li>
+        <li><a href="testimonials.html" class="text-decoration-none text-white me-2 ms-2 " >Testimonials</a></li>
+    </ul>
+    </div>  
+     </div>   
+   </div>
+</footer>
+</body>
+</html>
